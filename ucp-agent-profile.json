@@ -1,1 +1,88 @@
-{"ucp": {"version": "2026-04-08", "capabilities": {"dev.ucp.shopping.checkout": [{"version": "2026-04-08", "spec": "https://ucp.dev/2026-04-08/specification/checkout", "schema": "https://ucp.dev/2026-04-08/schemas/shopping/checkout.json"}], "dev.ucp.shopping.fulfillment": [{"version": "2026-04-08", "spec": "https://ucp.dev/2026-04-08/specification/fulfillment", "schema": "https://ucp.dev/2026-04-08/schemas/shopping/fulfillment.json", "extends": ["dev.ucp.shopping.checkout"]}]}, "payment_handlers": {"com.google.pay": [{"version": "2026-01-23", "spec": "https://pay.google.com/gp/p/ucp/2026-01-23/", "id": "gpay"}]}, "services": {"dev.ucp.shopping": [{"version": "2026-04-08", "transport": "mcp", "spec": "https://ucp.dev/2026-04-08/specification/overview"}]}}, "signing_keys": [{"alg": "ES256", "crv": "P-256", "kid": "muse-ucp-1", "kty": "EC", "use": "sig", "x": "-1tBK6h1UPXte4KXqUOa2M6K_IEWLTupYHHhdpf1ylo", "y": "Vzo2x1VrrBDYUQ_YLS1ONrrt5lsYm0rDgz4-BUdw_Ms"}]}
+{
+ "ucp": {
+  "version": "2026-08-25",
+  "capabilities": {
+   "dev.ucp.shopping.catalog.search": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+     "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"
+    }
+   ],
+   "dev.ucp.shopping.catalog.lookup": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+     "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_lookup.json"
+    }
+   ],
+   "dev.ucp.shopping.cart": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://ucp.dev/2026-08-25/specification/shopping/cart/",
+     "schema": "https://ucp.dev/2026-08-25/schemas/shopping/cart.json"
+    }
+   ],
+   "dev.ucp.shopping.checkout": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://ucp.dev/2026-08-25/specification/shopping/checkout/",
+     "schema": "https://ucp.dev/2026-08-25/schemas/shopping/checkout.json"
+    },
+    {
+     "version": "2026-04-08",
+     "spec": "https://ucp.dev/2026-04-08/specification/checkout",
+     "schema": "https://ucp.dev/2026-04-08/schemas/shopping/checkout.json"
+    }
+   ],
+   "dev.ucp.shopping.fulfillment": [
+    {
+     "version": "2026-08-25",
+     "spec": "https://ucp.dev/2026-08-25/specification/shopping/extensions/fulfillment/",
+     "schema": "https://ucp.dev/2026-08-25/schemas/shopping/fulfillment.json",
+     "extends": [
+      "dev.ucp.shopping.checkout",
+      "dev.ucp.shopping.cart"
+     ]
+    },
+    {
+     "version": "2026-04-08",
+     "spec": "https://ucp.dev/2026-04-08/specification/fulfillment",
+     "schema": "https://ucp.dev/2026-04-08/schemas/shopping/fulfillment.json",
+     "extends": [
+      "dev.ucp.shopping.checkout"
+     ]
+    }
+   ]
+  },
+  "payment_handlers": {
+   "com.google.pay": [
+    {
+     "version": "2026-01-23",
+     "spec": "https://pay.google.com/gp/p/ucp/2026-01-23/",
+     "id": "gpay"
+    }
+   ]
+  },
+  "services": {
+   "dev.ucp.shopping": [
+    {
+     "version": "2026-04-08",
+     "transport": "mcp",
+     "spec": "https://ucp.dev/2026-04-08/specification/overview"
+    }
+   ]
+  }
+ },
+ "signing_keys": [
+  {
+   "alg": "ES256",
+   "crv": "P-256",
+   "kid": "muse-ucp-1",
+   "kty": "EC",
+   "use": "sig",
+   "x": "-1tBK6h1UPXte4KXqUOa2M6K_IEWLTupYHHhdpf1ylo",
+   "y": "Vzo2x1VrrBDYUQ_YLS1ONrrt5lsYm0rDgz4-BUdw_Ms"
+  }
+ ]
+}
